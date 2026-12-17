@@ -6,3 +6,4 @@
 /.quarto/
 apps.R/rsconnect
 TAC.Rproj
+.DS_Store
